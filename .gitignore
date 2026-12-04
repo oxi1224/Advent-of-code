@@ -2,3 +2,5 @@
 */**/input*.txt
 */**/example*.txt
 *.out
+.*
+!.gitignore
